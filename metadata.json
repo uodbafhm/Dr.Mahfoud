@@ -1,0 +1,7 @@
+{
+  "name": "عيادة أسنان محفوظ - Mahfoud Dental Clinic simple",
+  "description": "عيادة أسنان احترافية متخصصة في أحدث تقنيات طب الأسنان بإشراف الدكتور محفوظ. Professional dental clinic featuring the latest technology by Dr. Mahfoud.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
